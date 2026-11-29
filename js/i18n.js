@@ -13,8 +13,13 @@
 // 'kt:langchange', (e) => ...)` to re-render their own bilingual content.
 
 // Bump when locales/*.json change, so browsers fetch the new text instead of a cached copy.
-const KT_ASSET_VERSION = '2026-11-29f';
-const KT_I18N = { lang: 'ar', dict: {}, ready: null };
+const KT_ASSET_VERSION = '2026-11-29g';
+// English for every visitor who hasn't picked a language (browser language and
+// location are ignored). Only a click on the language switch is remembered,
+// under KT_LANG_KEY, and it then applies on every page.
+const KT_DEFAULT_LANG = 'en';
+const KT_LANG_KEY = 'kt_lang_choice';
+const KT_I18N = { lang: KT_DEFAULT_LANG, dict: {}, ready: null };
 
 function ktGetNested(obj, path) {
   return path.split('.').reduce((acc, key) => (acc == null ? undefined : acc[key]), obj);
@@ -45,8 +50,8 @@ function ktUpdateSwitchButtons(lang) {
   });
 }
 
-async function ktSetLanguage(lang) {
-  if (lang !== 'ar' && lang !== 'en') lang = 'ar';
+async function ktSetLanguage(lang, remember) {
+  if (lang !== 'ar' && lang !== 'en') lang = KT_DEFAULT_LANG;
   const res = await fetch(`locales/${lang}.json?v=${KT_ASSET_VERSION}`);
   const dict = await res.json();
   KT_I18N.lang = lang;
@@ -54,15 +59,21 @@ async function ktSetLanguage(lang) {
   ktApplyDirection(lang);
   ktApplyTranslations(dict);
   ktUpdateSwitchButtons(lang);
-  try { localStorage.setItem('kt_lang', lang); } catch { /* private browsing, etc. -- fine to skip persisting */ }
+  if (remember) {
+    try { localStorage.setItem(KT_LANG_KEY, lang); } catch { /* private browsing, etc. -- fine to skip persisting */ }
+  }
   window.dispatchEvent(new CustomEvent('kt:langchange', { detail: { lang, dict } }));
 }
 
 function ktInitI18n() {
-  let saved = 'ar';
-  try { saved = localStorage.getItem('kt_lang') || 'ar'; } catch { /* default stands */ }
+  let saved = KT_DEFAULT_LANG;
+  try {
+    saved = localStorage.getItem(KT_LANG_KEY) || KT_DEFAULT_LANG;
+    // Older versions stored 'kt_lang' on every visit, chosen or not; drop it.
+    localStorage.removeItem('kt_lang');
+  } catch { /* default stands */ }
   document.querySelectorAll('.lang-switch button').forEach((btn) => {
-    btn.addEventListener('click', () => ktSetLanguage(btn.dataset.lang));
+    btn.addEventListener('click', () => ktSetLanguage(btn.dataset.lang, true));
   });
   KT_I18N.ready = ktSetLanguage(saved);
 }

@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="ar" dir="rtl">
+<html lang="en" dir="ltr">
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -8,7 +8,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="css/tokens.css" />
-<link rel="stylesheet" href="css/base.css" />
+<link rel="stylesheet" href="css/base.css?v=2026-11-29g" />
 <link rel="stylesheet" href="css/inner.css" />
 </head>
 <body data-page="contact">
@@ -42,11 +42,37 @@
   </section>
 
   <section class="section">
-    <div class="container" style="max-width:560px;">
-      <div class="card reveal center">
-        <div class="card-icon" style="margin-inline:auto;">✉️</div>
-        <h3 data-i18n="contact.emailLabel">Email</h3>
-        <p><a href="mailto:info@kidtrack.dev" dir="ltr">info@kidtrack.dev</a></p>
+    <div class="container contact-grid">
+      <div class="contact-info">
+        <div class="card reveal">
+          <div class="card-icon">✉️</div>
+          <h3 data-i18n="contact.emailLabel">Email</h3>
+          <p><a href="mailto:info@kidtrack.dev" dir="ltr">info@kidtrack.dev</a></p>
+        </div>
+      </div>
+
+      <div class="card reveal">
+        <h3 data-i18n="contact.formTitle">Send a message</h3>
+        <p class="form-note" data-i18n="contact.formNote">Sending opens your email app with your message ready to send to info@kidtrack.dev.</p>
+        <form id="contactForm" novalidate>
+          <div class="form-field">
+            <label for="cfName" data-i18n="contact.name">Name</label>
+            <input id="cfName" name="name" type="text" autocomplete="name" required />
+          </div>
+          <div class="form-field">
+            <label for="cfEmail" data-i18n="contact.email">Email</label>
+            <input id="cfEmail" name="email" type="email" autocomplete="email" dir="ltr" required />
+          </div>
+          <div class="form-field">
+            <label for="cfMessage" data-i18n="contact.message">Message</label>
+            <textarea id="cfMessage" name="message" rows="5" required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary btn-block" data-i18n="contact.send">Send Message</button>
+        </form>
+        <div class="form-success" id="contactSuccess" role="status">
+          <strong data-i18n="contact.readyTitle">Your message is ready in your email app.</strong>
+          <p data-i18n="contact.readyBody" style="margin:4px 0 0;">Press Send in your email app to deliver it. If no email app opened, write to us at info@kidtrack.dev.</p>
+        </div>
       </div>
     </div>
   </section>
@@ -74,7 +100,8 @@
   </div>
 </footer>
 
-<script src="js/i18n.js?v=2026-11-29f"></script>
+<script src="js/i18n.js?v=2026-11-29g"></script>
 <script src="js/main.js"></script>
+<script src="js/contact.js?v=2026-11-29g"></script>
 </body>
 </html>

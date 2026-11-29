@@ -138,6 +138,13 @@
   },
   "contact": {
     "hero": { "eyebrow": "Contact Us", "title": "Let's talk about KidTrack", "body": "Questions about the project, the technology, or a possible pilot? Reach out." },
-    "emailLabel": "Email"
+    "emailLabel": "Email",
+    "formTitle": "Send a message",
+    "formNote": "Sending opens your email app with your message ready to send to info@kidtrack.dev.",
+    "name": "Name", "email": "Email", "message": "Message", "send": "Send Message",
+    "errRequired": "Please fill in this field.", "errEmail": "Please enter a valid email address.",
+    "mailSubject": "KidTrack website message from", "mailName": "Name", "mailEmail": "Email", "mailMessage": "Message",
+    "readyTitle": "Your message is ready in your email app.",
+    "readyBody": "Press Send in your email app to deliver it. If no email app opened, write to us at info@kidtrack.dev."
   }
 }

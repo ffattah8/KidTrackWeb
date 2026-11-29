@@ -103,6 +103,19 @@ input, textarea, select { font-family: inherit; }
   .nav-links.open { transform: translateY(0); opacity: 1; pointer-events: auto; }
   .nav-toggle { display: block; }
 }
+/* Narrow phones (e.g. 390px): tighten the header so the logo, language switch,
+   demo button and menu button fit on one line without widening the page. */
+@media (max-width: 420px) {
+  .nav-actions { gap: 6px; }
+  .brand { gap: 6px; }
+  .lang-switch { padding: 4px; }
+  .lang-switch button { padding: 5px 9px; }
+  .nav-toggle { padding: 8px 4px; }
+}
+@media (max-width: 380px) {
+  .nav-actions .btn-sm { padding-inline: 12px; }
+  .brand { font-size: 17px; }
+}
 
 /* --- Footer --- */
 .site-footer { background: var(--navy); color: #cfe0f2; padding-block: var(--space-8) var(--space-6); }
