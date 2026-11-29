@@ -119,13 +119,13 @@
     "tech": {
       "eyebrow": "Technologies Used",
       "title": "The technologies behind KidTrack",
-      "body": "The platform is built on technologies actually used to develop the mobile app, the backend, the Owner dashboard and the face recognition system.",
+      "body": "The platform is built on technologies actually used to develop the mobile app, the backend, the Owner dashboard, the face recognition system, and the map and notification services.",
       "groups": [
-        { "title": "Mobile app", "items": ["Flutter & Dart", "Riverpod", "Provider", "go_router", "flutter_map", "Esri World Street Map & OpenStreetMap", "fl_chart", "Firebase Cloud Messaging"] },
+        { "title": "Mobile app", "items": ["Flutter & Dart", "Riverpod", "Provider", "go_router", "flutter_map", "fl_chart"] },
         { "title": "Backend & database", "items": ["Supabase", "PostgreSQL", "Row Level Security (RLS)", "Supabase Auth", "Supabase Storage", "Supabase Edge Functions", "TypeScript & Deno"] },
         { "title": "Owner dashboard", "items": ["React", "TypeScript", "Vite"] },
-        { "title": "KidTrack external camera system", "items": ["HTML, CSS & JavaScript", "face-api.js"] },
-        { "title": "Website", "items": ["HTML", "CSS", "JavaScript", "Google Fonts (Cairo)"] }
+        { "title": "Camera & face recognition system", "items": ["HTML, CSS & JavaScript", "face-api.js"] },
+        { "title": "Maps & notifications", "items": ["Esri World Street Map & OpenStreetMap", "Firebase Cloud Messaging"] }
       ]
     }
   },
@@ -141,7 +141,7 @@
   },
   "contact": {
     "hero": { "eyebrow": "Contact Us", "title": "Let's talk about KidTrack", "body": "Questions about the project, the technology, or a possible pilot? Reach out." },
-    "emailLabel": "Email", "email": "contact@kidtrack-project.example (placeholder)",
+    "emailLabel": "Email",
     "linkedinLabel": "LinkedIn", "linkedin": "linkedin.com/company/kidtrack (placeholder)",
     "formTitle": "Send a message",
     "formNote": "This is a demonstration form — messages are not yet sent to a live inbox (no backend is connected to it yet).",
