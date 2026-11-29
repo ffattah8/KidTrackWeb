@@ -139,6 +139,7 @@
   "contact": {
     "hero": { "eyebrow": "Contact Us", "title": "Let's talk about KidTrack", "body": "Questions about the project, the technology, or a possible pilot? Reach out." },
     "emailLabel": "Email",
+    "teamTitle": "Connect with Our Team", "linkedinProfile": "LinkedIn profile",
     "formTitle": "Send a message",
     "formNote": "Sending opens your email app with your message ready to send to info@kidtrack.dev.",
     "name": "Name", "email": "Email", "message": "Message", "send": "Send Message",

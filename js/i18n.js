@@ -13,7 +13,7 @@
 // 'kt:langchange', (e) => ...)` to re-render their own bilingual content.
 
 // Bump when locales/*.json change, so browsers fetch the new text instead of a cached copy.
-const KT_ASSET_VERSION = '2026-11-29g';
+const KT_ASSET_VERSION = '2026-11-29h';
 // English for every visitor who hasn't picked a language (browser language and
 // location are ignored). Only a click on the language switch is remembered,
 // under KT_LANG_KEY, and it then applies on every page.
