@@ -1,22 +1,13 @@
-// Features page — renders the legend and the status-labeled feature list
-// from the active locale. Every item's `status` key (implemented / partial
-// / prototype / planned) maps 1:1 to the CSS classes in base.css and the
-// legend labels in locales/*.json — see features.hero in the report for
-// why this honesty matters more than a longer feature list.
+// Features page — renders the feature list, the "Why KidTrack" grid and the
+// technology groups from the active locale. Where a feature is still a
+// prototype or a future idea, its own description says so.
 function ktRenderFeatures(dict) {
-  const legend = (dict.features && dict.features.legend) || {};
-  const legendEl = document.getElementById('featureLegend');
-  if (legendEl) {
-    legendEl.innerHTML = Object.entries(legend).map(([key, label]) => `
-      <span class="status-badge status-${key}">${label}</span>`).join('');
-  }
   const items = (dict.features && dict.features.items) || [];
   const listEl = document.getElementById('featureList');
   if (listEl) {
     listEl.innerHTML = items.map((item) => `
       <div class="feature-row reveal">
         <div class="feature-row-main"><h3>${item.title}</h3><p>${item.body}</p></div>
-        <span class="status-badge status-${item.status}">${legend[item.status] || item.status}</span>
       </div>`).join('');
   }
 
@@ -38,7 +29,7 @@ function ktRenderFeatures(dict) {
     techEl.innerHTML = techGroups.map((group) => `
       <div class="tech-group reveal">
         <h3>${group.title}</h3>
-        <div class="tech-chip-list">${group.items.map((t) => `<span class="tech-chip">${t}</span>`).join('')}</div>
+        <div class="tech-chip-list">${group.items.map((t) => `<span class="tech-chip" dir="auto">${t}</span>`).join('')}</div>
       </div>`).join('');
   }
 

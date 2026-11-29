@@ -10,13 +10,14 @@ function ktRenderAbout(dict) {
       </li>`).join('');
   }
   const team = (dict.about && dict.about.team) || [];
+  const linkLabel = (dict.about && dict.about.teamLinkedIn) || 'LinkedIn';
   const teamEl = document.getElementById('aboutTeam');
   if (teamEl) {
     teamEl.innerHTML = team.map((member) => `
       <div class="card reveal center">
         <div class="card-icon" style="margin-inline:auto;border-radius:50%;">🧑‍💻</div>
-        <h3 style="font-size:16px;">${member.name}</h3>
-        <p style="font-size:13px;">${member.role}</p>
+        <h3 style="font-size:16px;" dir="ltr">${member.name}</h3>
+        <a class="btn btn-outline btn-sm" href="${member.linkedin}" target="_blank" rel="noopener">${linkLabel}</a>
       </div>`).join('');
   }
   ktInitScrollReveal();
