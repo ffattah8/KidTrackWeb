@@ -13,7 +13,7 @@
 // 'kt:langchange', (e) => ...)` to re-render their own bilingual content.
 
 // Bump when locales/*.json change, so browsers fetch the new text instead of a cached copy.
-const KT_ASSET_VERSION = '2026-11-29e';
+const KT_ASSET_VERSION = '2026-11-29f';
 const KT_I18N = { lang: 'ar', dict: {}, ready: null };
 
 function ktGetNested(obj, path) {

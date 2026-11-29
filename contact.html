@@ -42,42 +42,11 @@
   </section>
 
   <section class="section">
-    <div class="container contact-grid">
-      <div class="contact-info">
-        <div class="card reveal">
-          <div class="card-icon">✉️</div>
-          <h3 data-i18n="contact.emailLabel">Email</h3>
-          <p><a href="mailto:info@kidtrack.dev" dir="ltr">info@kidtrack.dev</a></p>
-        </div>
-        <div class="card reveal">
-          <div class="card-icon">in</div>
-          <h3 data-i18n="contact.linkedinLabel">LinkedIn</h3>
-          <p data-i18n="contact.linkedin">linkedin.com/company/kidtrack (placeholder)</p>
-        </div>
-      </div>
-
-      <div class="card reveal">
-        <h3 data-i18n="contact.formTitle">Send a message</h3>
-        <p class="form-note" data-i18n="contact.formNote">This is a demonstration form — messages are not yet sent to a live inbox (no backend is connected to it yet).</p>
-        <form id="contactForm" novalidate>
-          <div class="form-field">
-            <label for="cfName" data-i18n="contact.name">Your name</label>
-            <input id="cfName" name="name" type="text" required />
-          </div>
-          <div class="form-field">
-            <label for="cfEmail" data-i18n="contact.email2">Your email</label>
-            <input id="cfEmail" name="email" type="email" required />
-          </div>
-          <div class="form-field">
-            <label for="cfMessage" data-i18n="contact.message">Message</label>
-            <textarea id="cfMessage" name="message" rows="5" required></textarea>
-          </div>
-          <button type="submit" class="btn btn-primary btn-block" data-i18n="contact.send">Send Message</button>
-        </form>
-        <div class="form-success" id="contactSuccess">
-          <strong data-i18n="contact.sentTitle">Thanks — in a live version, this would reach us.</strong>
-          <p data-i18n="contact.sentBody" style="margin:4px 0 0;">This demo form doesn't send real messages yet.</p>
-        </div>
+    <div class="container" style="max-width:560px;">
+      <div class="card reveal center">
+        <div class="card-icon" style="margin-inline:auto;">✉️</div>
+        <h3 data-i18n="contact.emailLabel">Email</h3>
+        <p><a href="mailto:info@kidtrack.dev" dir="ltr">info@kidtrack.dev</a></p>
       </div>
     </div>
   </section>
@@ -105,8 +74,7 @@
   </div>
 </footer>
 
-<script src="js/i18n.js?v=2026-11-29e"></script>
+<script src="js/i18n.js?v=2026-11-29f"></script>
 <script src="js/main.js"></script>
-<script src="js/contact.js"></script>
 </body>
 </html>

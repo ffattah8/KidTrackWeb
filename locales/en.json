@@ -102,8 +102,7 @@
       { "title": "Bus location tracking", "body": "Follow the bus's location on the map during the trip." },
       { "title": "Secure sign-in", "body": "The Owner dashboard is protected with multi-factor authentication (MFA)." },
       { "title": "AI face recognition", "body": "An external camera system recognizes enrolled students and flags anyone it doesn't recognize. This feature is still a prototype." },
-      { "title": "Recognition results screen", "body": "Shows recognition results, alerts, attendance records and the system's connection status in the Driver app." },
-      { "title": "Passenger counting", "body": "A future idea: an automated system that counts children as they board and leave the bus." }
+      { "title": "Recognition results screen", "body": "Shows recognition results, alerts, attendance records and the system's connection status in the Driver app." }
     ],
     "why": {
       "eyebrow": "Why KidTrack?",
@@ -130,22 +129,15 @@
     }
   },
   "demo": {
-    "hero": { "eyebrow": "Interactive Demo", "title": "Experience KidTrack for yourself", "body": "This is a self-contained walkthrough built from KidTrack's real screens and workflows, using entirely fictional demo data. No real students, guardians or accounts are involved, and nothing here connects to KidTrack's live system." },
-    "disclaimer": "Demo data only — names, trips and numbers below are fictional and reset whenever you reload this page.",
-    "roleLabel": "Choose a role to explore:",
-    "roles": { "parent": "Parent", "driver": "Driver", "kindergarten": "Kindergarten Staff", "owner": "Owner" },
+    "hero": { "eyebrow": "Interactive Demo", "title": "Experience KidTrack for yourself", "body": "Explore KidTrack's screens and its key features through an interactive experience that lets you move between the different roles and discover what each one offers." },
+    "roleLabel": "Choose a role to explore",
+    "roles": { "parent": "Parent", "driver": "Driver", "kindergarten": "Kindergarten Staff", "owner": "Platform Owner" },
     "real": {
-      "note": "These are the real app screens, compiled for the web with fictional demo data — not a recreation. No login, no real data, no connection to KidTrack's live system.",
       "openNewTab": "Open in a new tab"
     }
   },
   "contact": {
     "hero": { "eyebrow": "Contact Us", "title": "Let's talk about KidTrack", "body": "Questions about the project, the technology, or a possible pilot? Reach out." },
-    "emailLabel": "Email",
-    "linkedinLabel": "LinkedIn", "linkedin": "linkedin.com/company/kidtrack (placeholder)",
-    "formTitle": "Send a message",
-    "formNote": "This is a demonstration form — messages are not yet sent to a live inbox (no backend is connected to it yet).",
-    "name": "Your name", "email2": "Your email", "message": "Message", "send": "Send Message",
-    "sentTitle": "Thanks — in a live version, this would reach us.", "sentBody": "This demo form doesn't send real messages yet."
+    "emailLabel": "Email"
   }
 }
