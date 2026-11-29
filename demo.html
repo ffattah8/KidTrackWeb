@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>KidTrack — Interactive Demo</title>
+<link rel="icon" type="image/png" href="assets/brand/favicon.png" />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/tokens.css" />
+<link rel="stylesheet" href="css/base.css" />
+<link rel="stylesheet" href="css/inner.css" />
+<link rel="stylesheet" href="css/demo.css" />
+</head>
+<body data-page="demo">
+
+<header class="site-header">
+  <div class="container nav">
+    <a href="index.html" class="brand"><img src="assets/brand/kidtrack_mark.png" alt="KidTrack" class="brand-mark" /><span>KidTrack</span></a>
+    <nav class="nav-links" id="navLinks">
+      <a href="index.html" data-page="home" data-i18n="nav.home">Home</a>
+      <a href="about.html" data-page="about" data-i18n="nav.about">About</a>
+      <a href="services.html" data-page="services" data-i18n="nav.services">Solutions</a>
+      <a href="features.html" data-page="features" data-i18n="nav.features">Features</a>
+      <a href="demo.html" data-page="demo" data-i18n="nav.demo">Demo</a>
+      <a href="contact.html" data-page="contact" data-i18n="nav.contact">Contact</a>
+    </nav>
+    <div class="nav-actions">
+      <div class="lang-switch"><button type="button" data-lang="ar">ع</button><button type="button" data-lang="en">EN</button></div>
+      <button class="nav-toggle" aria-label="Menu" aria-expanded="false"><span></span></button>
+    </div>
+  </div>
+</header>
+
+<main>
+  <section class="page-hero">
+    <div class="container center">
+      <span class="eyebrow" data-i18n="demo.hero.eyebrow">Interactive Demo</span>
+      <h1 data-i18n="demo.hero.title">Experience KidTrack for yourself</h1>
+      <p class="page-hero-body" data-i18n="demo.hero.body">A self-contained walkthrough built from KidTrack's real screens.</p>
+      <p class="demo-disclaimer" data-i18n="demo.disclaimer">Demo data only.</p>
+    </div>
+  </section>
+
+  <section class="section demo-section">
+    <div class="container">
+
+      <!-- The real Flutter Parent/Driver/Kindergarten builds and the real
+           Owner Portal (Design Preview mode), all on fictional demo data,
+           no login, no real backend. -->
+      <div id="demoRealWrap">
+        <p class="demo-disclaimer" data-i18n="demo.real.note">These are the real app screens, compiled for the web with fictional demo data — not a recreation. No login, no real data, no connection to KidTrack's live system.</p>
+        <p class="role-label" data-i18n="demo.roleLabel">Choose a role to explore:</p>
+        <div class="role-tabs" id="realRoleTabs">
+          <button type="button" class="role-tab active" data-real-role="parent" data-i18n="demo.roles.parent">Parent</button>
+          <button type="button" class="role-tab" data-real-role="driver" data-i18n="demo.roles.driver">Driver</button>
+          <button type="button" class="role-tab" data-real-role="kindergarten" data-i18n="demo.roles.kindergarten">Kindergarten Admin</button>
+          <button type="button" class="role-tab" data-real-role="owner" data-i18n="demo.roles.owner">Owner</button>
+        </div>
+        <div class="real-demo-frame">
+          <iframe id="realDemoFrame" title="KidTrack real app demo" loading="lazy" allow="geolocation"></iframe>
+        </div>
+        <a id="realDemoOpenNewTab" class="btn btn-outline btn-sm" target="_blank" rel="noopener" data-i18n="demo.real.openNewTab">Open in a new tab</a>
+      </div>
+
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div><div class="brand" style="color:#fff;margin-bottom:10px;"><img src="assets/brand/kidtrack_mark.png" alt="KidTrack" class="brand-mark" /><span>KidTrack</span></div><p data-i18n="footer.tagline">Every Child. Every Journey. Safe.</p></div>
+      <div><h4 data-i18n="footer.navHeading">Site</h4><ul>
+        <li><a href="index.html" data-i18n="nav.home">Home</a></li>
+        <li><a href="about.html" data-i18n="nav.about">About</a></li>
+        <li><a href="services.html" data-i18n="nav.services">Solutions</a></li>
+        <li><a href="features.html" data-i18n="nav.features">Features</a></li>
+        <li><a href="demo.html" data-i18n="nav.demo">Demo</a></li>
+        <li><a href="contact.html" data-i18n="nav.contact">Contact</a></li>
+      </ul></div>
+      <div><h4 data-i18n="footer.rolesHeading">Built For</h4><ul>
+        <li data-i18n="footer.roles.0">Parents</li><li data-i18n="footer.roles.1">Drivers</li>
+        <li data-i18n="footer.roles.2">Kindergarten Staff</li><li data-i18n="footer.roles.3">Owners</li>
+      </ul></div>
+      <div><h4 data-i18n="footer.contactHeading">Contact</h4><ul><li><a href="contact.html">contact@kidtrack-project.example</a></li></ul></div>
+    </div>
+    <div class="footer-bottom"><span data-i18n="footer.rights">© 2026 KidTrack.</span><span data-i18n="footer.madeFor"></span></div>
+  </div>
+</footer>
+
+<script src="js/i18n.js?v=2026-11-29"></script>
+<script src="js/main.js"></script>
+<script src="js/demo-real.js?v=2026-11-29b"></script>
+</body>
+</html>

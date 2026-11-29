@@ -1,0 +1,42 @@
+/* Shared inner-page styles: hero band for About/Services/Features/Contact/Demo. */
+.page-hero { padding-block: var(--space-8) var(--space-7); background: var(--surface); }
+.page-hero h1 { font-size: 36px; margin-bottom: var(--space-3); }
+.page-hero-body { max-width: 640px; margin-inline: auto; font-size: 17px; }
+
+/* Features list rows */
+.feature-row {
+  display: flex; align-items: flex-start; justify-content: space-between; gap: var(--space-4);
+  padding: var(--space-5) 0; border-bottom: 1px solid var(--border);
+}
+.feature-row:last-child { border-bottom: none; }
+.feature-row-main { flex: 1; }
+.feature-row h3 { font-size: 17px; margin-bottom: 4px; }
+.feature-row p { margin: 0; font-size: 14px; }
+.feature-legend { display: flex; gap: var(--space-4); flex-wrap: wrap; margin-bottom: var(--space-6); justify-content: center; }
+
+/* Technologies Used (Features page) */
+.tech-groups { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: var(--space-5); }
+.tech-group { background: var(--card-bg); border: 1px solid var(--border); border-radius: var(--radius-md); padding: var(--space-5); }
+.tech-group h3 { font-size: 15px; margin-bottom: var(--space-3); }
+.tech-chip-list { display: flex; flex-wrap: wrap; gap: 8px; }
+.tech-chip {
+  display: inline-block; font-size: 12.5px; font-weight: 600; color: var(--navy);
+  background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius-pill);
+  padding: 5px 13px;
+}
+
+/* Contact page */
+.contact-grid { display: grid; grid-template-columns: .9fr 1.1fr; gap: var(--space-7); align-items: start; }
+.contact-info .card { margin-bottom: var(--space-4); }
+.form-field { margin-bottom: var(--space-4); }
+.form-field label { display: block; font-size: 13px; font-weight: 700; color: var(--navy); margin-bottom: 6px; }
+.form-field input, .form-field textarea {
+  width: 100%; padding: 12px 14px; border-radius: var(--radius-sm); border: 1px solid var(--border);
+  background: #fff; font-size: 15px; transition: border-color var(--transition-fast);
+}
+.form-field input:focus, .form-field textarea:focus { outline: none; border-color: var(--blue); }
+.form-note { font-size: 13px; color: var(--ink-soft); background: var(--surface); padding: 10px 14px; border-radius: var(--radius-sm); margin-bottom: var(--space-5); }
+.form-success { display: none; background: rgba(31,157,85,.1); color: var(--success); padding: var(--space-4); border-radius: var(--radius-md); margin-top: var(--space-4); }
+.form-success.show { display: block; }
+
+@media (max-width: 860px) { .contact-grid { grid-template-columns: 1fr; } }

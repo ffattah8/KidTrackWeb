@@ -1,0 +1,48 @@
+/* KidTrack — design tokens. Single source of truth for color, spacing,
+   radius and shadow so every page and the demo stay visually consistent. */
+:root {
+  /* Brand palette — sampled directly from the official KidTrack logo/app
+     icon and shared 1:1 with the Flutter app and Owner portal
+     (lib/core/theme/app_colors.dart, owner_portal/src/styles.css). */
+  --navy: #193054;
+  --navy-light: #24486C;
+  --blue: #193054;
+  --sky: #5BB6E1;
+  --yellow: #E9B23B;
+  --bg-light: #F6F8FB;
+
+  /* Derived */
+  --navy-700: #0F284E;
+  --blue-600: #0F284E;
+  --ink: #0E1C33;
+  --ink-soft: #5A6B85;
+  --border: #E2E8F0;
+  --card-bg: #ffffff;
+  --surface: var(--bg-light);
+  --success: #1B7F56;
+  --danger: #C93C3C;
+  --shadow-sm: 0 1px 2px rgba(15, 23, 42, 0.05);
+  --shadow-md: 0 8px 24px rgba(15, 23, 42, 0.10);
+  --shadow-lg: 0 16px 48px rgba(15, 23, 42, 0.16);
+
+  --radius-sm: 12px;
+  --radius-md: 16px;
+  --radius-lg: 20px;
+  --radius-pill: 999px;
+
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 24px;
+  --space-6: 32px;
+  --space-7: 48px;
+  --space-8: 64px;
+  --space-9: 96px;
+
+  --container: 1180px;
+  --font: 'Cairo', 'Segoe UI', Tahoma, Arial, sans-serif;
+
+  --transition-fast: 160ms ease;
+  --transition: 240ms cubic-bezier(.2,.8,.2,1);
+}

@@ -1,0 +1,41 @@
+# Dependencies
+node_modules/
+bower_components/
+
+# Environment & secrets (never commit)
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.keystore
+secrets.json
+credentials.json
+
+# Build tooling output / caches
+# (app-demo/ and owner-demo/ are intentionally committed: the live site serves them)
+dist/
+build/
+.cache/
+.parcel-cache/
+.vite/
+coverage/
+
+# Logs & temp files
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+*.tmp
+*.temp
+*.swp
+*.bak
+~$*
+
+# OS / editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+.claude/

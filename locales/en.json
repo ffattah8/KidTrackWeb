@@ -1,0 +1,168 @@
+{
+  "meta": {
+    "title": "KidTrack — Smart School Bus Monitoring & Child Safety",
+    "pages": { "home": "KidTrack — Smart School Bus Monitoring & Child Safety", "about": "KidTrack — About", "services": "KidTrack — Solutions", "features": "KidTrack — Features", "demo": "KidTrack — Interactive Demo", "contact": "KidTrack — Contact" }
+  },
+  "nav": {
+    "home": "Home", "about": "About", "services": "Solutions", "features": "Features",
+    "demo": "Demo", "contact": "Contact", "cta": "Try the Demo"
+  },
+  "footer": {
+    "tagline": "Every Child. Every Journey. Safe.",
+    "navHeading": "Site",
+    "rolesHeading": "Built For",
+    "contactHeading": "Contact",
+    "roles": ["Parents", "Drivers", "Kindergarten Admins", "Owners"],
+    "rights": "© 2026 KidTrack. Senior Project — University of Bahrain.",
+    "madeFor": "Built as a Senior Project, presented as a real product."
+  },
+  "home": {
+    "hero": {
+      "eyebrow": "Smart School Bus Safety",
+      "title": "Every Child. Every Journey. Safe.",
+      "subtitle": "KidTrack gives parents, drivers and kindergarten staff real-time visibility into every school bus trip — from the moment a child boards, to the moment they're home safe.",
+      "ctaPrimary": "Explore the Interactive Demo",
+      "ctaSecondary": "See How It Works",
+      "stat1Num": "4", "stat1Label": "Connected Roles",
+      "stat2Num": "Real-time", "stat2Label": "Trip & Attendance Tracking",
+      "stat3Num": "AI", "stat3Label": "Face Recognition (Prototype)"
+    },
+    "mock": { "badge": "On the bus", "boarded": "✓ Ahmed boarded the bus", "tripStarted": "Trip started · 7:02 AM" },
+    "problem": {
+      "eyebrow": "The Problem",
+      "title": "A school bus trip shouldn't be a black box",
+      "body": "Parents often have no visibility into their child's bus journey — did they board? Are they on the right bus? Did they arrive safely? Drivers and kindergarten staff juggle manual checklists with no shared source of truth. KidTrack replaces guesswork with one connected system, built around the trip itself."
+    },
+    "solutions": {
+      "eyebrow": "What KidTrack Does",
+      "title": "One platform, four connected roles",
+      "subtitle": "Every role sees exactly what it needs — no more, no less.",
+      "items": [
+        { "title": "Trip Monitoring", "body": "Drivers start, manage and end each outbound and return trip, with live status visible to kindergarten staff." },
+        { "title": "Boarding & Drop-off Tracking", "body": "Every child's boarding and drop-off is recorded against the active trip — automatically, not on a paper list." },
+        { "title": "Parent Notifications", "body": "Guardians are notified the moment their child boards, is dropped off, or their trip starts." },
+        { "title": "AI Face Recognition (Prototype)", "body": "A separate, external camera system (not the Driver app's own camera) recognizes enrolled students and clearly shows \"Unknown\" for anyone else; the Driver app only displays the result." }
+      ]
+    },
+    "roles": {
+      "eyebrow": "Who It's For",
+      "title": "Built around four real roles",
+      "items": [
+        { "title": "Parent", "body": "Track your child's trip, see boarding/drop-off status, and receive notifications in real time." },
+        { "title": "Driver", "body": "Manage your trips, see your student roster, and record attendance as children board and leave." },
+        { "title": "Kindergarten Admin", "body": "Monitor students, buses and trips in real time and follow up on parents' reports. Student, bus and trip records are read-only." },
+        { "title": "Owner", "body": "Manage kindergartens, accounts, buses and schedules from one administrative dashboard." }
+      ]
+    },
+    "cta": {
+      "title": "See it for yourself",
+      "body": "Explore the real screens of all four roles, running on fictional demo data — no installation, no account needed.",
+      "button": "Open the Interactive Demo"
+    }
+  },
+  "about": {
+    "hero": { "eyebrow": "About KidTrack", "title": "Built to make every school run visible", "body": "KidTrack started as a Senior Project at the University of Bahrain, aimed at a problem every parent of a school-bus rider knows well: not knowing what's happening on the ride." },
+    "vision": { "title": "Vision", "body": "A world where every parent feels their child's journey to and from school is as safe and visible as if they rode along." },
+    "mission": { "title": "Mission", "body": "To give schools, drivers and families one reliable source of truth for every school bus trip — built on real-time data, not guesswork." },
+    "objectivesTitle": "Objectives",
+    "objectives": [
+      "Give parents real-time peace of mind about their child's bus journey.",
+      "Give drivers a simple, reliable way to manage trips and attendance.",
+      "Give kindergarten staff full visibility without added operational overhead.",
+      "Explore how AI can make attendance recording faster and more accurate."
+    ],
+    "teamTitle": "Team",
+    "teamNote": "Team details below are placeholders, to be finalized by the project team.",
+    "team": [
+      { "name": "Team Member Name", "role": "Project Lead — placeholder" },
+      { "name": "Team Member Name", "role": "Backend & Database — placeholder" },
+      { "name": "Team Member Name", "role": "Mobile App Development — placeholder" },
+      { "name": "Team Member Name", "role": "UI/UX & Web — placeholder" }
+    ]
+  },
+  "services": {
+    "hero": { "eyebrow": "Solutions", "title": "What KidTrack delivers, role by role", "body": "Every solution below is part of the system we built — not a wish list. The one that is still a prototype is labeled as such." },
+    "items": [
+      { "title": "School Bus Trip Monitoring", "body": "Drivers start and manage outbound and return trips; kindergarten staff see live trip status for every bus." },
+      { "title": "Boarding & Drop-off Tracking", "body": "Attendance is recorded against the trip's current phase — boarding or drop-off — never guessed from thin air." },
+      { "title": "Parent Notifications", "body": "Automatic notifications when a trip starts, and when a child boards or is dropped off. On Android, boarding and drop-off also arrive as push notifications." },
+      { "title": "Guardian Absence Reporting", "body": "Parents can report a planned absence in advance, so drivers and staff aren't left guessing." },
+      { "title": "AI Face Recognition (Prototype)", "body": "A separate, external camera system (the KidTrack Camera website) identifies enrolled students, with a clear \"Unknown\" result for anyone else. The Driver app never uses its own camera for this — it only displays the results and alerts it receives. So far it has been tested only locally, using a laptop camera and enrolled students' photos. It has not been tested on an actual school bus, and its accuracy thresholds are still experimental." },
+      { "title": "Read-only Kindergarten Oversight", "body": "Kindergarten staff monitor students, buses, trips and attendance in real time, without the ability to alter student or guardian records." },
+      { "title": "Owner Management Portal", "body": "A separate web application, built with React and TypeScript, for managing kindergartens, accounts, buses, schedules and student records." }
+    ]
+  },
+  "features": {
+    "hero": { "eyebrow": "Product Features", "title": "What's built, what's in progress, what's ahead", "body": "We label every feature honestly — Implemented, Partial, Prototype or Planned — because a real product earns trust by being precise about itself." },
+    "legend": { "implemented": "Implemented", "partial": "Partial", "prototype": "Prototype", "planned": "Planned" },
+    "items": [
+      { "title": "Parent, Driver & Kindergarten apps", "body": "Three role-specific mobile experiences on one shared backend.", "status": "implemented" },
+      { "title": "Owner management portal", "body": "A separate React and TypeScript web application for platform-wide administration.", "status": "implemented" },
+      { "title": "Trip lifecycle management", "body": "Start trip, switch boarding → drop-off, end trip — with safeguards against invalid transitions.", "status": "implemented" },
+      { "title": "Boarding & drop-off attendance", "body": "Recorded per trip, with duplicate protection.", "status": "implemented" },
+      { "title": "Automatic parent notifications", "body": "Triggered directly by attendance and trip events. Boarding and drop-off are also sent as Android push notifications through Firebase Cloud Messaging.", "status": "implemented" },
+      { "title": "Live bus location map", "body": "Real-time position shown to parents and kindergarten staff.", "status": "implemented" },
+      { "title": "Secure Owner access (MFA)", "body": "Two-factor authentication protects platform administration.", "status": "implemented" },
+      { "title": "KidTrack external camera system for face recognition", "body": "A separate camera that runs outside the Driver app, through an independent website (KidTrack Camera), capturing faces and sending recognition results directly. So far it has been tested only locally, using a laptop camera and enrolled students' photos. It has not been tested on an actual school bus or with a bus-mounted camera, and its accuracy thresholds are still experimental.", "status": "prototype" },
+      { "title": "In-app camera monitoring screen (AI Recognition)", "body": "Displays only the results received from the external camera system: recognized student names, attendance records, unknown-person alerts, and camera connection status. It never uses the phone's own camera and performs no recognition itself.", "status": "implemented" },
+      { "title": "AI Passenger Counting", "body": "An idea for automatically counting passengers boarding and leaving the bus.", "status": "planned" }
+    ],
+    "why": {
+      "eyebrow": "Why KidTrack?",
+      "title": "One platform instead of scattered tools",
+      "body": "What sets KidTrack apart isn't a single idea — it's bringing everything a parent, driver and kindergarten need into one connected place.",
+      "items": [
+        { "title": "Everything in one platform", "body": "Trip monitoring, boarding/drop-off tracking, parent notifications, and results from the external face-recognition system — all in one place instead of scattered tools." },
+        { "title": "Real data, not guesswork", "body": "Every attendance status and notification is driven by a real event stored in the database — no paper lists, no estimates." },
+        { "title": "Permissions designed per role", "body": "Parent, Driver, Kindergarten staff and Owner each see only the information and permissions their job needs." },
+        { "title": "Honest about every feature", "body": "Every feature is clearly labeled — Implemented, Partial, Prototype or Planned — instead of overstating what the system can do." }
+      ]
+    },
+    "tech": {
+      "eyebrow": "Technologies Used",
+      "title": "What KidTrack is actually built with",
+      "body": "Verified against the project's real codebase — nothing listed here is aspirational.",
+      "groups": [
+        {
+          "title": "The three mobile apps (Parent, Driver, Kindergarten)",
+          "items": ["Flutter (Dart)", "Riverpod — state management in the Parent and Driver apps", "provider package — state management in the Kindergarten app", "go_router — navigation in the Driver app", "Firebase Cloud Messaging — Android push notifications for parents", "flutter_map with Esri World Street Map tiles (OpenStreetMap as fallback) — no Google Maps account or key", "fl_chart — charts on the Kindergarten dashboard"]
+        },
+        {
+          "title": "Backend & database",
+          "items": ["Supabase", "PostgreSQL with Row Level Security", "Auth", "Storage — student, report and face recognition photos", "Edge Functions written in TypeScript on Deno"]
+        },
+        {
+          "title": "Owner management portal",
+          "items": ["React", "TypeScript", "Vite"]
+        },
+        {
+          "title": "KidTrack external camera system",
+          "items": ["A separate website", "face-api.js — in-browser face recognition"]
+        },
+        {
+          "title": "This marketing website",
+          "items": ["Plain HTML, CSS and JavaScript (no framework)", "Cairo font from Google Fonts"]
+        }
+      ]
+    }
+  },
+  "demo": {
+    "hero": { "eyebrow": "Interactive Demo", "title": "Experience KidTrack for yourself", "body": "This is a self-contained walkthrough built from KidTrack's real screens and workflows, using entirely fictional demo data. No real students, guardians or accounts are involved, and nothing here connects to KidTrack's live system." },
+    "disclaimer": "Demo data only — names, trips and numbers below are fictional and reset whenever you reload this page.",
+    "roleLabel": "Choose a role to explore:",
+    "roles": { "parent": "Parent", "driver": "Driver", "kindergarten": "Kindergarten Admin", "owner": "Owner" },
+    "real": {
+      "note": "These are the real app screens, compiled for the web with fictional demo data — not a recreation. No login, no real data, no connection to KidTrack's live system.",
+      "openNewTab": "Open in a new tab"
+    }
+  },
+  "contact": {
+    "hero": { "eyebrow": "Contact Us", "title": "Let's talk about KidTrack", "body": "Questions about the project, the technology, or a possible pilot? Reach out." },
+    "emailLabel": "Email", "email": "contact@kidtrack-project.example (placeholder)",
+    "linkedinLabel": "LinkedIn", "linkedin": "linkedin.com/company/kidtrack (placeholder)",
+    "formTitle": "Send a message",
+    "formNote": "This is a demonstration form — messages are not yet sent to a live inbox (no backend is connected to it yet).",
+    "name": "Your name", "email2": "Your email", "message": "Message", "send": "Send Message",
+    "sentTitle": "Thanks — in a live version, this would reach us.", "sentBody": "This demo form doesn't send real messages yet."
+  }
+}
